@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "链接点击追踪器",
+  "version": "1.0.0",
+  "description": "跟踪和可视化网页链接的点击情况，支持自定义颜色配置",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "链接点击追踪器"
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

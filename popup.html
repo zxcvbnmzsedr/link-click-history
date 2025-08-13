@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>链接点击追踪器</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔗 链接追踪器</h1>
+    </header>
+    
+    <main>
+      <div class="stats-section">
+        <h2>当前页面统计</h2>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-number" id="totalLinks">-</span>
+            <span class="stat-label">总链接数</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="clickedLinks">-</span>
+            <span class="stat-label">已点击</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="totalClicks">-</span>
+            <span class="stat-label">总点击数</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions-section">
+        <button id="clearCurrentPage" class="btn btn-warning">
+          清除当前页面数据
+        </button>
+        <button id="openOptions" class="btn btn-primary">
+          配置设置
+        </button>
+      </div>
+
+      <div class="recent-section">
+        <h3>最近点击的链接</h3>
+        <div id="recentLinks" class="recent-links">
+          <p class="no-data">暂无数据</p>
+        </div>
+      </div>
+    </main>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

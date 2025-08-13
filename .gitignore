@@ -1,0 +1,25 @@
+# 开发工具生成的文件
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+
+# 生成图标的Python脚本（可选，因为已经生成了PNG文件）
+generate_icons.py
+
+# 系统文件
+Thumbs.db
+desktop.ini
+
+# 备份文件
+*.bak
+*.backup
+
+# 压缩文件
+*.zip
+*.rar
+*.7z

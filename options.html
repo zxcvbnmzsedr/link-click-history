@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>链接点击追踪器 - 配置</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔗 链接点击追踪器配置</h1>
+      <p>自定义链接颜色规则，让你的浏览体验更直观</p>
+    </header>
+
+    <main>
+      <section class="config-section">
+        <h2>颜色规则配置</h2>
+        <p class="description">
+          设置不同点击次数对应的链接颜色。规则按点击次数从低到高排序，系统会应用符合条件的最高规则。
+        </p>
+
+        <div class="rules-container" id="rulesContainer">
+          <!-- 规则项将通过JavaScript动态生成 -->
+        </div>
+
+        <div class="actions">
+          <button id="addRule" class="btn btn-primary">
+            <span>➕</span> 添加规则
+          </button>
+          <button id="resetRules" class="btn btn-secondary">
+            <span>🔄</span> 重置为默认
+          </button>
+        </div>
+      </section>
+
+      <section class="preview-section">
+        <h2>预览效果</h2>
+        <div class="preview-container">
+          <div class="preview-links" id="previewLinks">
+            <!-- 预览链接将通过JavaScript生成 -->
+          </div>
+        </div>
+      </section>
+
+      <section class="data-section">
+        <h2>数据管理</h2>
+        <div class="data-actions">
+          <button id="exportData" class="btn btn-info">
+            <span>📤</span> 导出数据
+          </button>
+          <button id="importData" class="btn btn-info">
+            <span>📥</span> 导入数据
+          </button>
+          <button id="clearAllData" class="btn btn-danger">
+            <span>🗑️</span> 清除所有数据
+          </button>
+        </div>
+        <input type="file" id="importFile" accept=".json" style="display: none;">
+      </section>
+    </main>
+
+    <footer>
+      <div class="save-section">
+        <button id="saveConfig" class="btn btn-success btn-large">
+          <span>💾</span> 保存配置
+        </button>
+        <div id="saveStatus" class="save-status"></div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
